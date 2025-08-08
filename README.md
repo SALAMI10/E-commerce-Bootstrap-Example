@@ -1,2 +1,2 @@
 # E-commerce-Bootstrap-Example
-Practically designed for front alone
+Practically designed for front end alone
